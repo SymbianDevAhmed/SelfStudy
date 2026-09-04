@@ -1,78 +1,125 @@
-\# SelfStudy
+# 📚 Java Collections Framework - Self Study
 
+A Java self-study project focused on understanding and practicing the fundamental concepts of the **Java Collections Framework**.
 
+## 📌 Project Overview
 
-A Java self-study project focused on the \*\*Java Collections Framework\*\*.
+The project explores different collection types and demonstrates how they can be used to store, manage, access, and modify groups of objects.
 
+The main topics covered are:
 
+- Sets
+- LinkedList
+- HashSet
+- HashMap
+- Iterators
 
-\## Topics Covered
+## 🧩 Topics Covered
 
+### 🔹 Sets
 
+A collection that does not allow duplicate elements.
 
-This project explores the fundamental concepts and common data structures of the Java Collections Framework:
+The examples cover:
 
+- Adding elements using `add()`
+- Removing elements using `remove()`
+- Checking whether an element exists using `contains()`
 
+### 🔗 LinkedList
 
-\- Sets
+A doubly-linked list that allows elements to be inserted and removed dynamically.
 
-\- LinkedList
+The examples cover:
 
-\- HashSet
+- Adding elements using `add()`
+- Adding elements at the beginning using `addFirst()`
+- Adding elements at the end using `addLast()`
+- Removing elements using `remove()`
+- Removing the first element using `removeFirst()`
+- Removing the last element using `removeLast()`
 
-\- HashMap
+### 🔸 HashSet
 
-\- Iterators
+A `Set` implementation backed by a `HashMap`.
 
+The examples cover:
 
+- Adding elements
+- Removing elements
+- Checking the collection size
 
-\## Key Concepts
+### 🗺️ HashMap
 
+A `Map` implementation based on a hash table.
 
+The examples cover:
 
-\### Sets
+- Adding key-value pairs using `put()`
+- Removing entries using `remove()`
+- Working with key-value pairs
 
-Working with collections that do not allow duplicate elements, including adding, removing, and checking elements.
+### 🔄 Iterators
 
+An `Iterator` allows traversal through the elements of a collection.
 
+The examples cover:
 
-\### LinkedList
+- Traversing collection elements using `hasNext()` and `next()`
+- Removing elements safely while iterating using `iterator.remove()`
 
-Working with dynamically sized linked lists and performing insertion and removal operations.
+## 🧠 Key Concepts
 
+- Java Collections Framework
+- Lists
+- Sets
+- Maps
+- LinkedList
+- HashSet
+- HashMap
+- Iterators
+- Adding and removing elements
+- Traversing collections
 
+## 🛠️ Technologies Used
 
-\### HashSet
+- Java
+- Java Collections Framework
+- NetBeans
+- Git
+- GitHub
 
-Understanding set implementation backed by a hash table and working with unique elements.
+## 📂 Project Structure
 
+```text
 
+SelfStudy/
+├── src/
+│   └── selfstudy/
+│       └── SelfStudy.java
+├── nbproject/
+├── build.xml
+├── manifest.mf
+├── README.md
+└── .gitignore
 
-\### HashMap
+▶️ How to Run
+1. Clone or download the repository.
+2. Open the project in NetBeans.
+3. Open SelfStudy.java.
+4. Run the Java application.
+5. Review the collection examples and their output in the console.
 
-Working with key-value pairs using a hash table-based map.
+📖 Learning Reference
+This project is based on self-study material covering the Java Collections Framework, including Sets, LinkedList, HashSet, HashMap, and Iterators. 
+The material also summarizes when to use each collection type:
+- HashSet: Fast operations and unordered data.
+- HashMap: Key-value pairs.
+- LinkedList: Frequent insertions and deletions.
+- Iterators: Traversing and modifying collections.
 
+🎯 Learning Objective
+The purpose of this project is to strengthen practical understanding of Java Collections and how different collection types can be used to manage groups of objects.
 
-
-\### Iterators
-
-Traversing collection elements and removing elements safely while iterating.
-
-
-
-\## Technologies
-
-
-
-\- Java
-
-\- Java Collections Framework
-
-
-
-\## Learning Reference
-
-
-
-This project was created as part of self-study based on the Java Collections Framework learning material.
-
+👨‍💻 Author
+Ahmed Gaber
