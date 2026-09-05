@@ -1,6 +1,8 @@
 # 📚 Java Collections Framework - Self Study
 
-A Java self-study project focused on understanding and practicing the fundamental concepts of the **Java Collections Framework**.
+> A Java self-study project focused on understanding and practicing the fundamental concepts of the **Java Collections Framework**.
+
+---
 
 ## 📌 Project Overview
 
@@ -14,9 +16,11 @@ The main topics covered are:
 - HashMap
 - Iterators
 
+---
+
 ## 🧩 Topics Covered
 
-### 🔹 **Sets**
+### 🔹 **`Sets`**
 
 A collection that does not allow duplicate elements.
 
@@ -26,7 +30,9 @@ The examples cover:
 - Removing elements using `remove()`
 - Checking whether an element exists using `contains()`
 
-### 🔗 **LinkedList**
+---
+
+### 🔗 **`LinkedList`**
 
 A doubly-linked list that allows elements to be inserted and removed dynamically.
 
@@ -39,7 +45,9 @@ The examples cover:
 - Removing the first element using `removeFirst()`
 - Removing the last element using `removeLast()`
 
-### 🔸 **HashSet**
+---
+
+### 🔸 **`HashSet`**
 
 A `Set` implementation backed by a `HashMap`.
 
@@ -49,7 +57,9 @@ The examples cover:
 - Removing elements
 - Checking the collection size
 
-### 🗺️ **HashMap**
+---
+
+### 🗺️ **`HashMap`**
 
 A `Map` implementation based on a hash table.
 
@@ -59,7 +69,9 @@ The examples cover:
 - Removing entries using `remove()`
 - Working with key-value pairs
 
-### 🔄 **Iterators**
+---
+
+### 🔄 **`Iterators`**
 
 An `Iterator` allows traversal through the elements of a collection.
 
@@ -67,6 +79,8 @@ The examples cover:
 
 - Traversing collection elements using `hasNext()` and `next()`
 - Removing elements safely while iterating using `iterator.remove()`
+
+---
 
 ## 🧠 Key Concepts
 
@@ -81,13 +95,21 @@ The examples cover:
 - Adding and removing elements
 - Traversing collections
 
+---
+
 ## 🛠️ Technologies Used
 
-- ☕ Java
-- 📚 Java Collections Framework
-- 💻 NetBeans
-- 🔧 Git
-- 🐙 GitHub
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java Collections](https://img.shields.io/badge/Java%20Collections-5382A1?style=for-the-badge&logo=openjdk&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
 
 ## 📂 Project Structure
 
@@ -103,6 +125,8 @@ SelfStudy/
 └── .gitignore
 ```
 
+---
+
 ## ▶️ How to Run
 
 1. Clone or download the repository.
@@ -110,6 +134,8 @@ SelfStudy/
 3. Open `SelfStudy.java`.
 4. Run the Java application.
 5. Review the collection examples and their output in the console.
+
+---
 
 ## 📖 Learning Reference
 
@@ -122,10 +148,14 @@ The material also summarizes when to use each collection type:
 - **`LinkedList`**: Frequent insertions and deletions.
 - **`Iterators`**: Traversing and modifying collections.
 
+---
+
 ## 🎯 Learning Objective
 
 The purpose of this project is to strengthen practical understanding of Java Collections and how different collection types can be used to manage groups of objects.
 
+---
+
 ## 👨‍💻 Author
 
-Ahmed Gaber
+**Ahmed Gaber**
