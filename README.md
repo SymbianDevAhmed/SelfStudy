@@ -16,7 +16,7 @@ The main topics covered are:
 
 ## 🧩 Topics Covered
 
-### 🔹 Sets
+### 🔹 **Sets**
 
 A collection that does not allow duplicate elements.
 
@@ -26,7 +26,7 @@ The examples cover:
 - Removing elements using `remove()`
 - Checking whether an element exists using `contains()`
 
-### 🔗 LinkedList
+### 🔗 **LinkedList**
 
 A doubly-linked list that allows elements to be inserted and removed dynamically.
 
@@ -39,7 +39,7 @@ The examples cover:
 - Removing the first element using `removeFirst()`
 - Removing the last element using `removeLast()`
 
-### 🔸 HashSet
+### 🔸 **HashSet**
 
 A `Set` implementation backed by a `HashMap`.
 
@@ -49,7 +49,7 @@ The examples cover:
 - Removing elements
 - Checking the collection size
 
-### 🗺️ HashMap
+### 🗺️ **HashMap**
 
 A `Map` implementation based on a hash table.
 
@@ -59,7 +59,7 @@ The examples cover:
 - Removing entries using `remove()`
 - Working with key-value pairs
 
-### 🔄 Iterators
+### 🔄 **Iterators**
 
 An `Iterator` allows traversal through the elements of a collection.
 
@@ -83,16 +83,15 @@ The examples cover:
 
 ## 🛠️ Technologies Used
 
-- Java
-- Java Collections Framework
-- NetBeans
-- Git
-- GitHub
+- ☕ Java
+- 📚 Java Collections Framework
+- 💻 NetBeans
+- 🔧 Git
+- 🐙 GitHub
 
 ## 📂 Project Structure
 
 ```text
-
 SelfStudy/
 ├── src/
 │   └── selfstudy/
@@ -102,24 +101,31 @@ SelfStudy/
 ├── manifest.mf
 ├── README.md
 └── .gitignore
+```
 
-▶️ How to Run
+## ▶️ How to Run
+
 1. Clone or download the repository.
 2. Open the project in NetBeans.
-3. Open SelfStudy.java.
+3. Open `SelfStudy.java`.
 4. Run the Java application.
 5. Review the collection examples and their output in the console.
 
-📖 Learning Reference
-This project is based on self-study material covering the Java Collections Framework, including Sets, LinkedList, HashSet, HashMap, and Iterators. 
-The material also summarizes when to use each collection type:
-- HashSet: Fast operations and unordered data.
-- HashMap: Key-value pairs.
-- LinkedList: Frequent insertions and deletions.
-- Iterators: Traversing and modifying collections.
+## 📖 Learning Reference
 
-🎯 Learning Objective
+This project is based on self-study material covering the Java Collections Framework, including Sets, LinkedList, HashSet, HashMap, and Iterators.
+
+The material also summarizes when to use each collection type:
+
+- **`HashSet`**: Fast operations and unordered data.
+- **`HashMap`**: Key-value pairs.
+- **`LinkedList`**: Frequent insertions and deletions.
+- **`Iterators`**: Traversing and modifying collections.
+
+## 🎯 Learning Objective
+
 The purpose of this project is to strengthen practical understanding of Java Collections and how different collection types can be used to manage groups of objects.
 
-👨‍💻 Author
+## 👨‍💻 Author
+
 Ahmed Gaber
