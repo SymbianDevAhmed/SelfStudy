@@ -4,6 +4,23 @@
 
 ---
 
+## 🧪 Explore the examples by menu option
+
+Open [`SelfStudy.java`](src/selfstudy/SelfStudy.java) to follow the numbered menu branches. The NetBeans project targets JDK 26.
+
+| Menu option | Collection in action |
+|---|---|
+| 1 — Add Student | `HashSet` checks name uniqueness, `HashMap` maps the ID to the name, and `LinkedList` preserves insertion order. |
+| 2 — Remove Student | Removes the name and its associated entries. |
+| 3 — Search Student | `HashSet.contains()` checks for the name. |
+| 4 — Display Students | Prints all three representations. |
+| 5 — Remove Student Using Iterator | Removes a matching entry with `Iterator.remove()` and updates the set and map. |
+| 6 — Exit | Closes the application. |
+
+Try adding ID `101` with the name `Ahmed`, displaying the collections, then removing `Ahmed` with option 5. Records are kept in memory during the run. Reusing an ID with another name replaces its map entry.
+
+---
+
 ## 📌 Project Overview
 
 The project explores different collection types and demonstrates how they can be used to store, manage, access, and modify groups of objects.
@@ -156,6 +173,6 @@ The purpose of this project is to strengthen practical understanding of Java Col
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
-**Ahmed Gaber**
+**[Ahmed Gaber](https://github.com/SymbianDevAhmed)**
