@@ -1,40 +1,10 @@
-# 📚 Java Collections Self Study
+# 📚 Java Collections Framework - Self Study
 
-<p align="center">
-  A Java console exercise that uses a student list to demonstrate sets, maps, linked lists, and iterators.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-26-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 26"/>
-  <img src="https://img.shields.io/badge/Ant-C71A36?style=for-the-badge" alt="Ant"/>
-  <img src="https://img.shields.io/badge/Console-Java_Application-3776AB?style=for-the-badge" alt="Console Java_Application"/>
-</p>
+> A Java self-study project focused on understanding and practicing the fundamental concepts of the **Java Collections Framework**.
 
 ---
 
-## 📌 About the Project
-
-The project explores different collection types and demonstrates how they can be used to store, manage, access, and modify groups of objects.
-
-The main topics covered are:
-
-- Sets
-- LinkedList
-- HashSet
-- HashMap
-- Iterators
-
----
-
-## ✨ Key Features
-
-- 📋 Add and search for students by name.
-- ⚙️ Display IDs and names in three collection types.
-- 📊 Remove a name directly or through an iterator.
-
----
-
-## 🚀 First demo
+## 🧪 Explore the examples by menu option
 
 Open [`SelfStudy.java`](src/selfstudy/SelfStudy.java) to follow the numbered menu branches. The NetBeans project targets JDK 26.
 
@@ -51,20 +21,31 @@ Try adding ID `101` with the name `Ahmed`, displaying the collections, then remo
 
 ---
 
-## 🧠 Java Concepts Applied
+## 📌 Project Overview
 
-A `HashSet` tracks unique names, a `HashMap` maps IDs to names, and a `LinkedList` stores insertion order. An `Iterator` traverses the list and removes a matching name.
+The project explores different collection types and demonstrates how they can be used to store, manage, access, and modify groups of objects.
+
+The main topics covered are:
+
+- Sets
+- LinkedList
+- HashSet
+- HashMap
+- Iterators
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies Used
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Ant-1B6AC6?style=for-the-badge" alt="Ant"/>
-  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
-</p>
+<div align="center">
 
-The checked-in NetBeans project uses Ant.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java Collections](https://img.shields.io/badge/Java%20Collections-5382A1?style=for-the-badge&logo=openjdk&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ---
 
@@ -72,32 +53,44 @@ The checked-in NetBeans project uses Ant.
 
 ```text
 SelfStudy/
-├── src/selfstudy/
-│   └── SelfStudy.java
+├── src/
+│   └── selfstudy/
+│       └── SelfStudy.java
+├── nbproject/
 ├── build.xml
-└── README.md
+├── manifest.mf
+├── README.md
+└── .gitignore
 ```
 
 ---
 
 ## ▶️ How to Run
 
-### Prerequisites
-
-- JDK 26
-- Apache NetBeans
-
-### Run in NetBeans
-
-1. Clone or download the repository and open the project root in NetBeans.
-2. Select JDK 26 as the project platform and choose **Run Project**.
-3. Follow the menu walkthrough above. With Ant and JDK 26 installed, you can also run `ant run` from the project root.
+1. Clone or download the repository.
+2. Open the project in NetBeans.
+3. Open `SelfStudy.java`.
+4. Run the Java application.
+5. Follow the menu walkthrough above and compare the collection output.
 
 ---
 
-## 🎯 Learning Objectives
+## 📖 Learning Reference
 
-- Compare how collection types represent the same data and practise safe iterator removal.
+This project is based on self-study material covering the Java Collections Framework, including Sets, LinkedList, HashSet, HashMap, and Iterators.
+
+The material also summarizes when to use each collection type:
+
+- **`HashSet`**: Fast operations and unordered data.
+- **`HashMap`**: Key-value pairs.
+- **`LinkedList`**: Keeps names in insertion order for traversal in this demo.
+- **`Iterators`**: Traversing and modifying collections.
+
+---
+
+## 🎯 Learning Objective
+
+The purpose of this project is to strengthen practical understanding of Java Collections and how different collection types can be used to manage groups of objects.
 
 ---
 
