@@ -35,85 +35,6 @@ The main topics covered are:
 
 ---
 
-## 🧩 Topics Covered
-
-### 🔹 **`Sets`**
-
-A collection that does not allow duplicate elements.
-
-The examples cover:
-
-- Adding elements using `add()`
-- Removing elements using `remove()`
-- Checking whether an element exists using `contains()`
-
----
-
-### 🔗 **`LinkedList`**
-
-A doubly-linked list that allows elements to be inserted and removed dynamically.
-
-The examples cover:
-
-- Adding elements using `add()`
-- Adding elements at the beginning using `addFirst()`
-- Adding elements at the end using `addLast()`
-- Removing elements using `remove()`
-- Removing the first element using `removeFirst()`
-- Removing the last element using `removeLast()`
-
----
-
-### 🔸 **`HashSet`**
-
-A `Set` implementation backed by a `HashMap`.
-
-The examples cover:
-
-- Adding elements
-- Removing elements
-- Checking the collection size
-
----
-
-### 🗺️ **`HashMap`**
-
-A `Map` implementation based on a hash table.
-
-The examples cover:
-
-- Adding key-value pairs using `put()`
-- Removing entries using `remove()`
-- Working with key-value pairs
-
----
-
-### 🔄 **`Iterators`**
-
-An `Iterator` allows traversal through the elements of a collection.
-
-The examples cover:
-
-- Traversing collection elements using `hasNext()` and `next()`
-- Removing elements safely while iterating using `iterator.remove()`
-
----
-
-## 🧠 Key Concepts
-
-- Java Collections Framework
-- Lists
-- Sets
-- Maps
-- LinkedList
-- HashSet
-- HashMap
-- Iterators
-- Adding and removing elements
-- Traversing collections
-
----
-
 ## 🛠️ Technologies Used
 
 <div align="center">
@@ -150,7 +71,7 @@ SelfStudy/
 2. Open the project in NetBeans.
 3. Open `SelfStudy.java`.
 4. Run the Java application.
-5. Review the collection examples and their output in the console.
+5. Follow the menu walkthrough above and compare the collection output.
 
 ---
 
@@ -162,7 +83,7 @@ The material also summarizes when to use each collection type:
 
 - **`HashSet`**: Fast operations and unordered data.
 - **`HashMap`**: Key-value pairs.
-- **`LinkedList`**: Frequent insertions and deletions.
+- **`LinkedList`**: Keeps names in insertion order for traversal in this demo.
 - **`Iterators`**: Traversing and modifying collections.
 
 ---
